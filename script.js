@@ -275,8 +275,8 @@
     { label: "Go to Contact", hint: "g c", run: go("#contact") },
     { label: "Toggle light / dark theme", hint: "t", run: toggleTheme },
     { label: "Copy email address", hint: "e", run: () => navigator.clipboard?.writeText(CONFIG.email).then(() => toast("Email copied"), () => toast("Copy failed")) },
-    { label: "Open GitHub", hint: "↗", run: () => open("https://github.com/", "_blank", "noopener") },
-    { label: "Open LinkedIn", hint: "↗", run: () => open("https://linkedin.com/", "_blank", "noopener") }
+    { label: "Open GitHub", hint: "↗", run: () => open("https://github.com/haxxirr", "_blank", "noopener") },
+    { label: "Open LinkedIn", hint: "↗", run: () => open("https://linkedin.com/in/hashir-khan-b19a32440/", "_blank", "noopener") }
   ];
   let shown = [], sel = 0;
   const paint = () => {
